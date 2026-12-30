@@ -1,6 +1,6 @@
 import 'package:flutter/scheduler.dart';
 import 'package:flutter/services.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import '../config/brand.dart';
 import '../data/levels_and_skins.dart';
 import '../game/snake_engine.dart';

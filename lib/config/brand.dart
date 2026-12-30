@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 /// Central brand configuration for ProDreems.
 /// Update contactEmail and websiteUrl before uploading to Google Play Console.

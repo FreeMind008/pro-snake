@@ -1,6 +1,6 @@
 import 'dart:collection';
 import 'dart:math';
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import '../data/levels_and_skins.dart';
 import '../models/game_models.dart';
 

@@ -1,5 +1,5 @@
 import 'package:flutter/services.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import 'config/brand.dart';
 import 'screens/splash_screen.dart';
 import 'services/sound_service.dart';
